@@ -6,7 +6,7 @@ The SA Academy School Intelligence & Performance Analytics project explores how 
 
 The project involved developing a relational database, connecting it to Power BI and building an interactive dashboard to transform school data into meaningful insights.
 
-Project Objectives
+## Project Objectives
 
 - Monitor academic performance across classes and subjects.
 - Analyse student performance across different assessment types.
@@ -26,7 +26,7 @@ Project Objectives
 | Power BI | Data modelling, analysis and dashboard development |
 
 
-Database Design
+## Database Design
 
 A relational database was developed using four main tables:
 
@@ -37,7 +37,7 @@ A relational database was developed using four main tables:
 
 The database structure and relationships were designed and visualised using draw.io.
 
-Dashboard Pages
+## Dashboard Pages
 
 The Power BI dashboard contains four main pages:
 
@@ -62,6 +62,29 @@ The Power BI dashboard contains four main pages:
 ![Student Insights & Intervention](./04_Insight.png)
 
 
+## Key Analytical Findings
+
+Analysis of the simulated dataset revealed:
+
+- Three students recorded overall average scores below the 45-point performance threshold.
+- Nine identified students recorded Mathematics scores below 60.
+- Some students with low academic performance had zero recorded absences, suggesting that attendance alone does not explain every academic performance concern.
+- Class-level and individual student analysis provided different perspectives for identifying areas requiring further investigation.
+
+These findings highlight the importance of examining academic performance, subject-level results and attendance together when considering appropriate student support.
+
+## Project Outcome
+
+The project provided practical experience in relational database development, SQL, data modelling, database connectivity and Power BI dashboard development.
+
+More importantly, it explored how data can move beyond reporting figures to support meaningful questions about teaching, learning and student outcomes.
+
+## Dataset Note
+
+This project uses a simulated school dataset created for learning, analysis and demonstration purposes. It does not contain actual student records or represent the operational performance of a real school.
+
+
+
 ## Project Resources
 
 ### 1. Project Documentation
@@ -76,25 +99,6 @@ The Power BI dashboard contains four main pages:
 ### 4. Database Model
 [Download the MySQL Workbench Model](./Student_Performance_Attendance_Analytics_System_eer.sql.mwb)
 
-Key Analytical Findings
 
-Analysis of the simulated dataset revealed:
-
-- Three students fell below the 45-point performance threshold.
-- Nine identified students recorded Mathematics scores below 60.
-- Some students with low academic performance had no recorded absences, highlighting the importance of examining academic needs beyond attendance records.
-- The dashboard allows management to investigate performance patterns at both class and individual student levels.
-
-These findings demonstrate how different indicators can be examined together to inform further investigation and appropriate academic support.
-
-Project Outcome
-
-The project provided practical experience in relational database development, SQL, data modelling, database connectivity and Power BI dashboard development.
-
-More importantly, it explored how data can move beyond reporting figures to support meaningful questions about teaching, learning and student outcomes.
-
-Dataset Note
-
-This project uses a simulated school dataset created for learning, analysis and demonstration purposes. It does not contain actual student records or represent the operational performance of a real school.
 
 
