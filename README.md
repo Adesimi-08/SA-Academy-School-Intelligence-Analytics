@@ -58,12 +58,20 @@ The Power BI dashboard contains four main pages:
 ### 4. Student Insights & Intervention
 ![Student Insights & Intervention](./04_Insight.png)
 
-Project Files
 
-- "Project Documentation" (SA_Academy_System_Project.pdf)
-- "Dashboard Walkthrough Video" (SA_Academy_System_glimpse.mp4)
-- "SQL Database Script" (Student_Performance_Attendance_Analytics_System.sql)
-- "MySQL Workbench Model" (Student_Performance_Attendance_Analytics_System_eer.sql.mwb)
+## Project Resources
+
+### 1. Project Documentation
+[Read the Project Documentation (PDF)](./SA_Academy_System_Project.pdf)
+
+### 2. Dashboard Walkthrough
+[Download the Dashboard Walkthrough Video](./SA_Academy_System_glimpse.mp4)
+
+### 3. SQL Database Script
+[View the SQL Database Script](./Student_Performance_Attendance_Analytics_System.sql)
+
+### 4. Database Model
+[Download the MySQL Workbench Model](./Student_Performance_Attendance_Analytics_System_eer.sql.mwb)
 
 Key Analytical Findings
 
