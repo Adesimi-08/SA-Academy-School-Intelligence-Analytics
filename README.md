@@ -43,23 +43,20 @@ The Power BI dashboard contains four main pages:
 3. Attendance & Engagement: Tracks attendance patterns, absence rates, punctuality and students with repeated late arrivals.
 4. Student Insights & Intervention: Supports closer investigation of academic performance and highlights areas requiring management attention.
 
-   Dashboard Preview
+   
+## Dashboard Preview
 
-1. School Overview
+### 1. School Overview
+![School Overview](./01_Overview.png)
 
-"School Overview" (01_Overview.png)
+### 2. Student Performance
+![Student Performance](./02_Student%20Performance.png)
 
-2. Student Performance
+### 3. Attendance & Engagement
+![Attendance & Engagement](./03_Attendance.png)
 
-"Student Performance" (02_Student%20Performance.png)
-
-3. Attendance & Engagement
-
-"Attendance and Engagement" (03_Attendance.png)
-
-4. Student Insights & Intervention
-
-"Student Insights" (04_Insight.png)
+### 4. Student Insights & Intervention
+![Student Insights & Intervention](./04_Insight.png)
 
 Project Files
 
