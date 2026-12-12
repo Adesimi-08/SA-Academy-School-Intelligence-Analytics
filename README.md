@@ -14,14 +14,17 @@ Project Objectives
 - Identify students who may require academic intervention.
 - Support more informed, data-driven school management decisions.
 
-Tools and Technologies
 
-Tool| Purpose
-MySQL| Database creation and management
-SQL| Database queries and data manipulation
-draw.io| Database design and relationship visualisation
-ODBC| Database connectivity
-Power BI| Data modelling, analysis and dashboard development
+## Tools and Technologies
+
+| Tool | Purpose |
+|---|---|
+| MySQL | Database creation and management |
+| SQL | Database queries and data manipulation |
+| draw.io | Database design and relationship visualisation |
+| ODBC | Database connectivity |
+| Power BI | Data modelling, analysis and dashboard development |
+
 
 Database Design
 
@@ -94,6 +97,4 @@ Dataset Note
 
 This project uses a simulated school dataset created for learning, analysis and demonstration purposes. It does not contain actual student records or represent the operational performance of a real school.
 
-Project Evidence
 
-Dashboard screenshots, the walkthrough video, SQL evidence and project documentation will be included in this repository.
